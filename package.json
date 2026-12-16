@@ -12,7 +12,7 @@
 	"author": "Joe McCann",
 	"license": "MIT",
 	"devDependencies": {
-		"standard": "^14.3.3",
+		"standard": "^17.1.2",
 		"tape": "^4.13.2"
 	}
 }
